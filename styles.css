@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a1a;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+}
+
+.title {
+    text-align: center;
+    font-size: 1.4rem;
+    padding: 16px;
+    color: #8888aa;
+    flex-shrink: 0;
+}
+
+/* --- Lyrics area --- */
+
+#lyrics-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 24px;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 40vh;
+}
+
+.lyric-line {
+    font-size: 2.6rem;
+    line-height: 1.5;
+    padding: 12px 8px;
+    text-align: center;
+    color: #ffd700;
+}
+
+/* --- Controls --- */
+
+#controls {
+    flex-shrink: 0;
+    padding: 12px 24px 32px;
+    background: #0f0f24;
+    border-top: 1px solid #1a1a3a;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #2a2a4a;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 8px;
+    position: relative;
+}
+
+#progress-fill {
+    height: 100%;
+    background: #ffd700;
+    border-radius: 4px;
+    width: 0%;
+    transition: width 0.1s linear;
+}
+
+#time-display {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #8888aa;
+    margin-bottom: 12px;
+}
+
+#play-btn {
+    display: block;
+    margin: 0 auto;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #ffd700;
+    background: transparent;
+    color: #ffd700;
+    font-size: 2rem;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.2s ease;
+}
+
+#play-btn:active {
+    background: rgba(255, 215, 0, 0.15);
+}
+
+/* Hide scrollbar but keep scrollable */
+#lyrics-container::-webkit-scrollbar {
+    display: none;
+}
+
+#lyrics-container {
+    scrollbar-width: none;
+}
+
+/* --- Library page --- */
+
+.library-title {
+    font-size: 2rem;
+    color: #ffd700;
+    padding: 32px 16px 16px;
+}
+
+#song-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 24px;
+}
+
+.song-card {
+    display: block;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+    border: 2px solid #2a2a4a;
+    border-radius: 12px;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: border-color 0.2s ease;
+}
+
+.song-card:active {
+    border-color: #ffd700;
+}
+
+.song-title {
+    display: block;
+    font-size: 1.8rem;
+    color: #ffd700;
+    margin-bottom: 4px;
+}
+
+.song-artist {
+    display: block;
+    font-size: 1.1rem;
+    color: #8888aa;
+}
+
+/* --- Player header --- */
+
+.header {
+    flex-shrink: 0;
+    padding: 12px 16px 0;
+}
+
+.back-link {
+    display: inline-block;
+    color: #8888aa;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 8px 4px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.back-link:active {
+    color: #ffd700;
+}
+
+.scale-label {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #ffd700;
+    padding-bottom: 8px;
+}
